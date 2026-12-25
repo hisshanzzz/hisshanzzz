@@ -1,8 +1,11 @@
-<img src="profile/header.svg" width="100%" alt="Mohamed Hisshan, AI and Data Science Undergraduate">
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="profile/header-still.webp">
+  <img src="profile/header.webp" width="100%" alt="Mohamed Hisshan, AI and Data Science Undergraduate. A 3D flight through a city made from his GitHub contributions.">
+</picture>
+</p>
 
-<br><br>
-
-<img align="right" width="220" src="profile/avatar.png" alt="Mohamed Hisshan hosting StageCraft 2026 at IIT">
+<img align="right" width="220" src="profile/photo.jpg" alt="Mohamed Hisshan">
 
 ### About Me
 
