@@ -13,7 +13,7 @@ I study Artificial Intelligence and Data Science at IIT Colombo, affiliated with
 
 I build at hackathons and I build on my own, mostly around problems in Sri Lanka like bank scams, crop diseases, data protection and the cost of living.
 
-**I am passionate in Artficial Intelligence, Data Science, Machine LEarning, Law, International Relations, Governance, Youth Leadership and Community Participation.**
+**I am passionate about Artificial Intelligence, Data Science, Machine Learning, Law, International Relations, Governance, Youth Leadership and Community Participation.**
 
 <p>
 <a href="https://hisshan.work"><img height="24" src="https://img.shields.io/badge/Portfolio-hisshan.work-f0b429?style=flat-square&labelColor=22272e" alt="Portfolio"></a>
@@ -28,14 +28,14 @@ I build at hackathons and I build on my own, mostly around problems in Sri Lanka
 <tr>
 <td width="50%" valign="top">
 <h4><a href="https://govi-hitha-2-0-ahr8.vercel.app/">GoviHitha 2.0</a></h4>
-<p><i>Top 12 of 100+ Teams, HACKELITE 3.0</i></p>
+<p><i>Finalist, Top 12 of 100+ Teams, HACKELITE 3.0</i></p>
 <p>A crop advisor for Sri Lankan farmers. Take a photo of a sick plant and it names the disease, checks the weather in your district and gives you a plan for the day.</p>
 <p><code>Gemini Vision</code> <code>Google ADK</code> <code>Open-Meteo</code></p>
 <p><a href="https://govi-hitha-2-0-ahr8.vercel.app/">Live Site</a></p>
 </td>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/DeepCover-spec/Vortex-OTP-classifier">Vortex OTP Shield</a></h4>
-<p><i>Finalist, TensorForge 2.0</i></p>
+<p><i>Fourth Place, TensorForge 2.0</i></p>
 <p>Checks if an SMS or WhatsApp message is trying to steal your bank OTP. Works in Sinhala, Tamil, Singlish and English, and warns us when scammers change their wording.</p>
 <p><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Docker</code></p>
 <p><a href="https://github.com/DeepCover-spec/Vortex-OTP-classifier">Code</a></p>
@@ -44,7 +44,7 @@ I build at hackathons and I build on my own, mostly around problems in Sri Lanka
 <tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/hisshanzzz/Redline">Redline</a></h4>
-<p><i>Top 10, NeuroX, NSBM Green University</i></p>
+<p><i>Finalist, Top 10, NeuroX, NSBM Green University</i></p>
 <p>Reads a company policy and checks it against Sri Lanka's Personal Data Protection Act. Each finding is marked compliant, at risk or non-compliant.</p>
 <p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>PostgreSQL</code> <code>Claude</code></p>
 <p><a href="https://github.com/hisshanzzz/Redline">Code</a></p>
@@ -146,12 +146,12 @@ I build at hackathons and I build on my own, mostly around problems in Sri Lanka
 |:--|:--|
 | 2026 | **Winner**, All-Island Inter-University Case Study Championship |
 | 2026 | **Winner**, IIT Excellence Award |
-| 2026 | **Third Place**, Geveo Ignite 2026 Inter-University Ideathon, Geveo Australasia |
-| 2026 | **Finalist**, TensorForge 2.0 AI Engineering and MLOps Buildathon, IEEE Computer Society of KDU |
+| 2026 | **Third Place out of 150+ Teams**, Geveo Ignite 2026 Inter-University Ideathon, Geveo Australasia |
+| 2026 | **Fourth Place**, TensorForge 2.0 AI Engineering and MLOps Buildathon, IEEE Computer Society of KDU |
+| 2026 | **Finalist, Top 12 of 100+ Teams**, HACKELITE 3.0, University of Moratuwa |
+| 2026 | **Finalist, Top 10**, NeuroX, NSBM Green University |
 | 2026 | **Finalist**, CodeRally, Advanced Category, IIT |
-| 2026 | **Top 12 of 100+ Teams**, HACKELITE 3.0, University of Moratuwa |
-| 2026 | **Top 10**, NeuroX, NSBM Green University |
-| 2026 | IASC Asteroid Search Campaign with Team Celestial Vanguard and SEDS Sri Lanka |
+| 2026 | **Team Captain**, Celestial Vanguard, IASC Asteroid Search Campaign with NASA, in partnership with SEDS Sri Lanka |
 
 ### Experience and Leadership
 
@@ -162,7 +162,10 @@ I build at hackathons and I build on my own, mostly around problems in Sri Lanka
 | The AI Collective, Sri Lanka | Head of Partnerships and Sponsorships, Founding Team |
 | TRACE Research Plus | Innovation Representative |
 | Colombo Independent Debaters' Society | Director of Non-Debate Affairs |
-| English Pro Hub | Founder and English Tutor |
+| U.S. Embassy, Colombo | Youth Forum Member, American Spaces |
+| United People Global | UPG Biashara Entrepreneur with Distinction, Tribe Sherpa of Tribe 45 |
+| AATSL Emerging Toastmasters Club | Vice President Membership (2024/25), Treasurer (2023/24) |
+| National Youth Leadership Programme | IMUN University Ambassador |
 
 ### GitHub Activity
 
