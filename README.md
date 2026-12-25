@@ -13,7 +13,7 @@ I study Artificial Intelligence and Data Science at IIT Colombo, affiliated with
 
 I build at hackathons and I build on my own, mostly around problems in Sri Lanka like bank scams, crop diseases, data protection and the cost of living.
 
-**I am looking for an internship in AI, Data Science or Software Development.**
+**I am passionate in Artficial Intelligence, Data Science, Machine LEarning, Law, International Relations, Governance, Youth Leadership and Community Participation.**
 
 <p>
 <a href="https://hisshan.work"><img height="24" src="https://img.shields.io/badge/Portfolio-hisshan.work-f0b429?style=flat-square&labelColor=22272e" alt="Portfolio"></a>
