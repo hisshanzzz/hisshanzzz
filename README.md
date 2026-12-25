@@ -1,124 +1,166 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/dark.svg?v=7#gh-dark-mode-only" width="100%" alt="Mohamed Hisshan banner"/>
-  <img src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/light.svg?v=7#gh-light-mode-only" width="100%" alt="Mohamed Hisshan banner"/>
+<img src="profile/header.svg" width="100%" alt="Mohamed Hisshan, AI and Data Science Undergraduate">
+
+<br><br>
+
+<img align="right" width="220" src="profile/avatar.png" alt="Mohamed Hisshan hosting StageCraft 2026 at IIT">
+
+### About Me
+
+I study Artificial Intelligence and Data Science at IIT Colombo, affiliated with Robert Gordon University in the UK. I am also reading for an LLB at the Open University of Sri Lanka.
+
+I build at hackathons and I build on my own, mostly around problems in Sri Lanka like bank scams, crop diseases, data protection and the cost of living.
+
+**I am looking for an internship in AI, Data Science or Software Development.**
+
+<p>
+<a href="https://hisshan.work"><img height="24" src="https://img.shields.io/badge/Portfolio-hisshan.work-f0b429?style=flat-square&labelColor=22272e" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/mohamed-jaufer-mohamed-hisshan-31399525b"><img height="24" src="https://img.shields.io/badge/LinkedIn-Mohamed_Hisshan-0a66c2?style=flat-square&labelColor=22272e" alt="LinkedIn"></a>
+<a href="https://medium.com/@hisshan2004"><img height="24" src="https://img.shields.io/badge/Medium-@hisshan2004-57606a?style=flat-square&labelColor=22272e" alt="Medium"></a>
+<a href="mailto:hisshanm@yahoo.com"><img height="24" src="https://img.shields.io/badge/Email-hisshanm@yahoo.com-c5392f?style=flat-square&labelColor=22272e" alt="Email"></a>
 </p>
 
-# Hi, I'm Mohamed Hisshan
+### Featured Projects
 
-<img align="right" alt="Mohamed Hisshan — Stage Craft 2026" width="220" src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/profile/avatar.png?v=1" />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://govi-hitha-2-0-ahr8.vercel.app/">GoviHitha 2.0</a></h4>
+<p><i>Top 12 of 100+ Teams, HACKELITE 3.0</i></p>
+<p>A crop advisor for Sri Lankan farmers. Take a photo of a sick plant and it names the disease, checks the weather in your district and gives you a plan for the day.</p>
+<p><code>Gemini Vision</code> <code>Google ADK</code> <code>Open-Meteo</code></p>
+<p><a href="https://govi-hitha-2-0-ahr8.vercel.app/">Live Site</a></p>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/DeepCover-spec/Vortex-OTP-classifier">Vortex OTP Shield</a></h4>
+<p><i>Finalist, TensorForge 2.0</i></p>
+<p>Checks if an SMS or WhatsApp message is trying to steal your bank OTP. Works in Sinhala, Tamil, Singlish and English, and warns us when scammers change their wording.</p>
+<p><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Docker</code></p>
+<p><a href="https://github.com/DeepCover-spec/Vortex-OTP-classifier">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/hisshanzzz/Redline">Redline</a></h4>
+<p><i>Top 10, NeuroX, NSBM Green University</i></p>
+<p>Reads a company policy and checks it against Sri Lanka's Personal Data Protection Act. Each finding is marked compliant, at risk or non-compliant.</p>
+<p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>PostgreSQL</code> <code>Claude</code></p>
+<p><a href="https://github.com/hisshanzzz/Redline">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/hisshanzzz/recall">ReCall</a></h4>
+<p><i>Cursor Buildathon Colombo 2026</i></p>
+<p>An AI companion that talks with dementia patients using their own memory book, then sends the caregiver a summary. Four of us built it in 24 hours.</p>
+<p><code>Next.js</code> <code>LiveKit</code> <code>Gemini</code> <code>Supabase</code></p>
+<p><a href="https://github.com/hisshanzzz/recall">Code</a> | <a href="https://youtube.com/shorts/dYMUKUocIl4">Demo Video</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/DeepCover-spec/vortex-ticket-classifier">Vortex Ticket Classifier</a></h4>
+<p><i>TensorForge 2.0, Phase 2</i></p>
+<p>Reads customer support tickets in English, Sinhala, Tamil and Singlish, sorts them into 11 categories and sends each one to the right team.</p>
+<p><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Docker</code></p>
+<p><a href="https://github.com/DeepCover-spec/vortex-ticket-classifier">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<h4><a href="https://github.com/hisshanzzz/fifa-world-cup-2026-intel">FIFA World Cup 2026 Intel</a></h4>
+<p><i>June to July 2026</i></p>
+<p>A match predictor trained on about 3,800 international results, with a player tracker and a sentiment dashboard next to it.</p>
+<p><code>Python</code> <code>pandas</code> <code>scikit-learn</code> <code>Streamlit</code></p>
+<p><a href="https://github.com/hisshanzzz/fifa-world-cup-2026-intel">Code</a> | <a href="https://medium.com/@hisshan2004/3-python-dashboards-for-fifa-world-cup-2026-42e2526fc0c7">Article</a></p>
+</td>
+</tr>
+</table>
 
-**AI & Data Science student** · **Speaker** · **Builder** · Colombo, Sri Lanka
+### More Projects
 
-Currently focused on shipping practical AI tools and speaking gigs around Colombo.
+| Project | What It Does | Built With |
+|:--|:--|:--|
+| [**Cost of Living Pulse**](https://github.com/hisshanzzz/price-trends-in-sri-lanka) | Tracks 25 months of prices for seven essentials in Sri Lanka, using a practice dataset. [Live Page](https://hisshanzzz.github.io/price-trends-in-sri-lanka/) | Python, pandas, Streamlit |
+| [**Telco Customer Churn**](https://github.com/hisshanzzz/telco-churn-production) | Machine Learning coursework on which customers are likely to leave a telecom company | Python, scikit-learn |
+| **EquiDerm** | Second year group project, in progress. Compares two deep learning models for fair skin lesion triage | Python, ResNet50, EfficientNet-B0 |
+| [**SpeechLens**](https://github.com/hisshanzzz/speechlens) | Checks a speech for timing, filler words and readability. I use it for my English students | Python |
+| [**SpellQuest**](https://github.com/hisshanzzz/latex-cv/tree/main/spellquest) | Free spelling game for school students, made for English Pro Hub. [Play It](https://spellquest-englishprohub.netlify.app/) | JavaScript, Netlify |
+| [**Buildathon District Platform**](https://github.com/hisshanzzz/colombo-build-live) | Leaderboard and map for Cursor Build Live events, covering all 25 districts | Next.js, TypeScript, Supabase |
+| [**Urban Wildlife Rescue System**](https://github.com/hisshanzzz/urban_wildlife_rescue_system) | Scores animal rescue reports by priority and matches each one to a suitable team | Java |
+| [**Malabe Tuk-Tuk Spares Depot**](https://github.com/hisshanzzz/java_coursework) | Desktop app for stock, cart and dealers at a spare parts shop | Java, JavaFX, Maven |
+| [**Popcorn Portal**](https://github.com/hisshanzzz/Popcorn_Portal_Movie_Site) | Movie guide with genre filters and a review form. [Live Site](https://popcorn-portal-psi.vercel.app/) | HTML, CSS, JavaScript |
+| [**The Tales of JV Pirates**](https://github.com/hisshanzzz/JVPirates) | 2D pirate game by Team Typhoons for CraftQuest at the American Center, Colombo | Python, Pygame |
+| [**PharmaRestock**](https://github.com/hisshanzzz/pharma-restock) | In progress. Suggests what a pharmacy should order for the next 14 days | Python |
 
-I grew up on stages - Toastmasters, Debate, Emcee, Public Speaking - not in a code editor. I started building when I saw real problems. Speakers losing points on timing, students needing better tools, teams needing to ship under pressure.
+### Tech Stack
 
-Now I build things that match how I actually work: clear, practical, and made for real people.
+**Languages**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-The_Stage-f0b429?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-three-swart-10.vercel.app/)
-[![Medium](https://img.shields.io/badge/Medium-FIFA_WC_2026_Intel-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@hisshan2004/3-python-dashboards-for-fifa-world-cup-2026-42e2526fc0c7)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-jaufer-mohamed-hisshan-31399525b)
-[![Email](https://img.shields.io/badge/Email-hisshanm@yahoo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hisshanm@yahoo.com)
+<p>
+<img height="28" src="https://img.shields.io/badge/Python-22272e?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+<img height="28" src="https://img.shields.io/badge/SQL-22272e?style=flat-square&logo=sqlite&logoColor=7FC8F0" alt="SQL">
+<img height="28" src="https://img.shields.io/badge/Java-22272e?style=flat-square&logo=openjdk&logoColor=F89820" alt="Java">
+<img height="28" src="https://img.shields.io/badge/R-22272e?style=flat-square&logo=r&logoColor=75AADB" alt="R">
+<img height="28" src="https://img.shields.io/badge/JavaScript-22272e?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+<img height="28" src="https://img.shields.io/badge/TypeScript-22272e?style=flat-square&logo=typescript&logoColor=5A9FE0" alt="TypeScript">
+<img height="28" src="https://img.shields.io/badge/HTML5-22272e?style=flat-square&logo=html5&logoColor=F16529" alt="HTML5">
+</p>
 
-<br clear="right"/>
+**Data Science and Machine Learning**
 
----
+<p>
+<img height="28" src="https://img.shields.io/badge/pandas-22272e?style=flat-square&logo=pandas&logoColor=E70488" alt="pandas">
+<img height="28" src="https://img.shields.io/badge/NumPy-22272e?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy">
+<img height="28" src="https://img.shields.io/badge/scikit--learn-22272e?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
+<img height="28" src="https://img.shields.io/badge/Jupyter-22272e?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter">
+<img height="28" src="https://img.shields.io/badge/Plotly-22272e?style=flat-square&logo=plotly&logoColor=9A8CFF" alt="Plotly">
+<img height="28" src="https://img.shields.io/badge/Streamlit-22272e?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+<img height="28" src="https://img.shields.io/badge/Gemini-22272e?style=flat-square&logo=googlegemini&logoColor=B79CF0" alt="Gemini">
+<img height="28" src="https://img.shields.io/badge/Claude-22272e?style=flat-square&logo=claude&logoColor=D97757" alt="Claude">
+</p>
 
-## 📌 Pinned — Buildathon District Platform (Build Live)
+**Web and Backend**
 
-> **Colombo · Galle · Kandy · Jaffna** — live district leaderboards for Cursor Build Live events across Sri Lanka. Check in from your district, watch the map light up, browse archived hackathon results.
+<p>
+<img height="28" src="https://img.shields.io/badge/React-22272e?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img height="28" src="https://img.shields.io/badge/Next.js-22272e?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js">
+<img height="28" src="https://img.shields.io/badge/FastAPI-22272e?style=flat-square&logo=fastapi&logoColor=00C7A9" alt="FastAPI">
+<img height="28" src="https://img.shields.io/badge/Express-22272e?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express">
+<img height="28" src="https://img.shields.io/badge/PostgreSQL-22272e?style=flat-square&logo=postgresql&logoColor=8DB8E8" alt="PostgreSQL">
+<img height="28" src="https://img.shields.io/badge/Supabase-22272e?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase">
+</p>
 
-| | Link |
-|---|------|
-| 🗺️ **Live site** | [colombo-build-live.vercel.app](https://colombo-build-live.vercel.app) |
-| 💻 **Code** | [github.com/hisshanzzz/colombo-build-live](https://github.com/hisshanzzz/colombo-build-live) |
-| 🔗 **GitHub Pages** | [hisshanzzz.github.io/colombo-build-live](https://hisshanzzz.github.io/colombo-build-live) → Vercel |
+**Tools**
 
----
+<p>
+<img height="28" src="https://img.shields.io/badge/Git-22272e?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+<img height="28" src="https://img.shields.io/badge/GitHub-22272e?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub">
+<img height="28" src="https://img.shields.io/badge/GitHub_Actions-22272e?style=flat-square&logo=githubactions&logoColor=5BA7FF" alt="GitHub Actions">
+<img height="28" src="https://img.shields.io/badge/Docker-22272e?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+<img height="28" src="https://img.shields.io/badge/Maven-22272e?style=flat-square&logo=apachemaven&logoColor=E0506A" alt="Maven">
+<img height="28" src="https://img.shields.io/badge/Vercel-22272e?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel">
+</p>
 
-## 📌 Pinned — ReCall (Cursor Buildathon 2026)
+### Achievements
 
-> **Team SustainX · Cursor 24H Buildathon Colombo · May 2026** — AI voice companion for dementia patients. Avatar agent **Ama** speaks Sinhala, uses a family memory book, and sends caregivers WhatsApp session summaries.
+| Year | Result |
+|:--|:--|
+| 2026 | **Winner**, All-Island Inter-University Case Study Championship |
+| 2026 | **Winner**, IIT Excellence Award |
+| 2026 | **Third Place**, Geveo Ignite 2026 Inter-University Ideathon, Geveo Australasia |
+| 2026 | **Finalist**, TensorForge 2.0 AI Engineering and MLOps Buildathon, IEEE Computer Society of KDU |
+| 2026 | **Finalist**, CodeRally, Advanced Category, IIT |
+| 2026 | **Top 12 of 100+ Teams**, HACKELITE 3.0, University of Moratuwa |
+| 2026 | **Top 10**, NeuroX, NSBM Green University |
+| 2026 | IASC Asteroid Search Campaign with Team Celestial Vanguard and SEDS Sri Lanka |
 
-| | Link |
-|---|------|
-| 🎬 **Demo** | [YouTube — 60s walkthrough](https://youtube.com/shorts/dYMUKUocIl4) |
-| 💻 **Code** | [github.com/hisshanzzz/recall](https://github.com/hisshanzzz/recall) |
-| 👥 **Team** | Hiruka Devendra · Methuli Heenkenda · Sehara Kodikara · Mohamed Hisshan |
+### Experience and Leadership
 
----
+| Organisation | Role |
+|:--|:--|
+| IEEE Student Branch of IIT | Treasurer |
+| Students' Union of IIT | Sports and Wellness Director |
+| The AI Collective, Sri Lanka | Head of Partnerships and Sponsorships, Founding Team |
+| TRACE Research Plus | Innovation Representative |
+| Colombo Independent Debaters' Society | Director of Non-Debate Affairs |
+| English Pro Hub | Founder and English Tutor |
 
-## 📌 Pinned — FIFA World Cup 2026 Intel
+### GitHub Activity
 
-> **New on Medium:** [I Built 3 Python Dashboards for FIFA World Cup 2026](https://medium.com/@hisshan2004/3-python-dashboards-for-fifa-world-cup-2026-42e2526fc0c7) — match predictor, player tracker, and live sentiment on real CC0 data. Round of 16 in production.
-
-| | Link |
-|---|------|
-| 📖 **Read** | [Medium article](https://medium.com/@hisshan2004/3-python-dashboards-for-fifa-world-cup-2026-42e2526fc0c7) |
-| 💻 **Code** | [github.com/hisshanzzz/fifa-world-cup-2026-intel](https://github.com/hisshanzzz/fifa-world-cup-2026-intel) |
-| 🔮 **Live** | [Match Predictor](https://wc2026-match-predictor.streamlit.app) · [Player Tracker](https://wc2026-player-tracker.streamlit.app) · [Sentiment](https://wc2026-sentiment.streamlit.app) |
-
----
-
-## What I've built
-
-| | Project | What it does |
-|---|---------|--------------|
-| 🎤 | [**SpeechLens**](https://github.com/hisshanzzz/speechlens) | Checks speech scripts for timing, filler words and readability |
-| ⚽ | [**FIFA World Cup 2026 Intel**](https://github.com/hisshanzzz/fifa-world-cup-2026-intel) | Match predictor, player tracker, and sentiment apps on real WC data — [Medium write-up](https://medium.com/@hisshan2004/3-python-dashboards-for-fifa-world-cup-2026-42e2526fc0c7) |
-| 📈 | [**Price Trends in Sri Lanka**](https://github.com/hisshanzzz/price-trends-in-sri-lanka) | Jupyter analysis of essential price trends (2023–2025) with pandas and matplotlib |
-| 🧠 | [**ReCall**](https://github.com/hisshanzzz/recall) | AI voice companion for dementia patients — **Team SustainX, Cursor Buildathon 2026** · [demo](https://youtube.com/shorts/dYMUKUocIl4) |
-| 🎭 | [**The Stage**](https://github.com/hisshanzzz/Portfolio) | My portfolio — spotlight cursor, Toastmasters timing lights, live SpeechLens demo |
-| 🎮 | [**JV Pirates**](https://github.com/hisshanzzz/JVPirates) | 2D Pygame adventure — Team Typhoons, CraftQuest @ American Center Colombo |
-| 🗺️ | [**Buildathon District Platform**](https://github.com/hisshanzzz/colombo-build-live) | Live district leaderboards for **Colombo · Galle · Kandy · Jaffna** Build Live — [live site](https://colombo-build-live.vercel.app) |
-
----
-
-## Background
-
-- **Education:** Robert Gordon University × Open University of Sri Lanka — AI & Data Science
-- **Also:** Toastmaster (4.5+ yrs) · Founder, [English Pro Hub](https://www.linkedin.com/in/mohamed-jaufer-mohamed-hisshan-31399525b) · Speech adjudicator (25+ contests)
-- **Highlights:** Provincial 2nd — English Day Dictation (2022) · District 3rd — Prepared Speech (2023) · Best Presenter — Eastern Province Leadership Programme (2023)
-
----
-
-## Tech I use
-
-`Python` · `JavaScript` · `TypeScript` · `Next.js` · `pandas` · `matplotlib` · `Jupyter` · `Pygame` · `LiveKit` · `Gemini` · `Supabase` · `Git`
-
----
-
-## GitHub activity
-
-<div align="center">
-
-<!-- Cards are drawn by .github/scripts/render-graphs.py. Colors are attributes, not CSS. -->
-<img height="165" src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/profile/stats.svg?v=9" alt="GitHub stats" />
-<img height="165" src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/profile/streak.svg?v=9" alt="GitHub streak" />
-
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/hisshanzzz/hisshanzzz/main/profile/activity.svg?v=9" alt="Contribution graph" />
-
-</div>
-
-> Stats, streak, and the contribution graph are drawn in this repo from the GitHub API and refreshed hourly. The colors sit on the shapes themselves, so the cards stay readable.
-
----
-
-> *"Good code, like a good speech, should be clear before it is clever."*
-
----
-
-<div align="center">
-
-**Let's connect** — I love talking about speech, AI, and building things that actually help people.
-
-</div>
-
-
----
-
-### Open to collabs
-
-Hackathons, campus clubs, and student builder projects. Ping me on LinkedIn.
+<img src="profile/activity.svg" width="100%" alt="Key numbers and contribution calendar for the last year">

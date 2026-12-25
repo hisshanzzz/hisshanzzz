@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Draw stats, streak, and contribution graph
+      - name: Draw the activity card
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/render-graphs.py
@@ -39,7 +39,7 @@ jobs:
           # entirely: the committed graphs are last-known-good regenerated files,
           # never something that needs merging.
           backup="$(mktemp -d)"
-          for f in streak.svg stats.svg activity.svg; do
+          for f in activity.svg; do
             [ -f "profile/$f" ] && cp "profile/$f" "$backup/$f"
           done
 
@@ -47,10 +47,10 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             mkdir -p profile
-            for f in streak.svg stats.svg activity.svg; do
+            for f in activity.svg; do
               [ -f "$backup/$f" ] && cp "$backup/$f" "profile/$f"
             done
-            git add profile/streak.svg profile/stats.svg profile/activity.svg
+            git add profile/activity.svg
             if git diff --cached --quiet; then
               echo "no graph changes to commit"; exit 0
             fi
